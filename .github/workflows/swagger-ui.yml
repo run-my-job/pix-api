@@ -1,11 +1,8 @@
 name: Swagger UI -> GitHub Pages
-on:
-  push:
-    branches:
-      - master
+on: push
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v2
